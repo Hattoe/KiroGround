@@ -18,6 +18,10 @@ Aplikasi hanya punya lima halaman: **Beranda · Riwayat · + Tambah · Chat · P
 
 Kartu "Untung bulan ini" di Beranda bisa dimatikan lewat `ringkasanUang` di `src/config.js`.
 
+## Buku panduan pengguna
+
+Panduan lengkap cara memakai aplikasi (untuk pengguna awam, bukan teknis) ada di [`docs/manual-penggunaan.md`](docs/manual-penggunaan.md).
+
 ## Menjalankan di komputer
 
 Butuh [Node.js](https://nodejs.org) 18 atau lebih baru.
@@ -81,7 +85,7 @@ Aplikasi sengaja membedakan dua hal yang sering dikira sama, jadi angka di beber
 - **Penjualan (omzet)** = nilai barang yang terjual, dibayar penuh atau belum.
 - **Uang masuk (kas)** = uang yang benar-benar diterima dan masuk ke laci.
 
-Contoh: jual Rp 750.000 tapi baru dibayar Rp 400.000 → penjualan +Rp 750.000, uang masuk +Rp 400.000. Jadi "penjualan Rp 1,4 jt" di Beranda vs "uang masuk Rp 1,2 jt" di Riwayat bukan bug — yang satu nilai jualan, yang satu uang yang sudah di tangan. Begitu juga **laba/rugi** beda dengan **uang di kas**. Penjelasan lengkap untuk tim ada di [`.kiro/steering/money-concepts.md`](.kiro/steering/money-concepts.md).
+Contoh: jual Rp 750.000 tapi baru dibayar Rp 400.000 → penjualan +Rp 750.000, uang masuk +Rp 400.000. Jadi "penjualan Rp 1,4 jt" di Beranda vs "uang masuk Rp 1,2 jt" di Riwayat bukan bug — yang satu nilai jualan, yang satu uang yang sudah di tangan. Begitu juga **laba/rugi** beda dengan **uang di kas** — untung di atas kertas belum tentu sama dengan uang yang ada sekarang.
 
 ## Catatan prototype
 
